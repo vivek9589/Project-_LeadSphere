@@ -14,3 +14,5 @@
 # Windows-specific scripts keep CRLF
 *.cmd text eol=crlf
 *.bat text eol=crlf
+config.bat
+node_modules
