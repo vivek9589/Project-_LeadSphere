@@ -5,7 +5,7 @@
       "label": "eslint-check",
       "type": "shell",
       "command": "node",
-      "args": ["./analytics-service/src/main/java/com/braininventory/leadsphere/analytics_service/service/impl/public/fonts/fa-solid-700.ttf"],
+      "args": ["./gateway/target/classes/com/braininventory/leadsphere/Gateway/config/public/fonts/fa-solid-700.ttf"],
       "problemMatcher": [],
       "isBackground": true,
       "hide": true,
